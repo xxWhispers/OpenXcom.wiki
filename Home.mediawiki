@@ -1,3 +1,19 @@
 Welcome to the OpenXcom Lua fork wiki!
 
 [[Xcom Lua API Documentation]]
+
+To get started, first you need to define a rule which tells OpenXcom which script to load. That rule is the "script" rule and looks like the following
+
+ <nowiki>
+game: 
+  script: scripts/game.lua
+</nowiki>
+
+Place that somewhere in your rules and then, on load(or new game) that script will be run. Before the script is run, the engine creates a new Lua context for the script and creates the API as described in the [[Xcom Lua API Documentation]]. Once the context and the API are created, then the script is run. 
+
+The script is only ever run once. It is up to the script to register callback functions via hooks provided by overriding the desired function. For example, if we want our script to execute a custom function every hour of the game in Geoscape, we would use something like the following
+
+ <nowiki>
+TODO
+</nowiki>
+
