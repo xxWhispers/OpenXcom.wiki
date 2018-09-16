@@ -1,0 +1,72 @@
+Welcome to the OpenXcom Lua fork wiki!
+
+
+Xcom Lua API Documentation
+
+xcom.getName()
+xcom.getDifficulty()
+xcom.getIsIronman()
+
+xcom.getGameState()
+xcom.getHasBeenWarned()
+
+xcom.getGameTime()
+xcom.getMonthsPassed()
+
+xcom.getResearchScoresList()
+xcom.getFundHistoryList()
+xcom.getMaintenanceHistoryList()
+xcom.getIncomeHistoryList()
+xcom.getExpendituresHistoryList()
+
+xcom.getGlobeZoom()
+xcom.setGlobeZoom(number)
+
+xcom.getCountriesList()
+
+	xcom.getCountry(number)
+	xcom.addCountry(object)
+	xcom.removeCountry(number)
+
+xcom.getRegionList()
+
+	xcom.getRegion(number)
+	xcom.addRegion(object)
+	xcom.removeRegion(number)
+
+xcom.getBasesList()
+
+	xcom.getBase(number) - returns a number identifying the base and a user object that can be passed to @xcom.base functions
+	xcom.addBase(object) - adds a base and returns a unique number identifying the new base as wel as the base user object which can be passed to @xcom.base functions
+	xcom.removeBase(number) - removes a base by unique id and returns true if successful.
+
+xcom.getUfoList()
+
+	xcom.getUfo(number)
+	xcom.addUfo(object)
+	xcom.removeUfo(number)
+
+xcom.getWaypointList()
+
+	xcom.getWaypoint(number)
+	xcom.addWaypoint(object)
+	xcom.removeWaypoint(number)
+
+xcom.getAlienBaseList()
+
+	xcom.getAlienBase(number)
+	xcom.addAlienBase(object)
+	xcom.removeAlienBase(number)
+
+xcom.getAlienStrategy()
+
+xcom.getDiscoveredResearchList()
+
+xcom.getUfopediaRuleStatus(string)
+xcom.getManufacturingRuleStatus(string)
+xcom.getResearchRuleStatus(string)
+
+xcom.getActiveMissionsList()
+
+xcom.getFunds()
+xcom.setFunds(number)
