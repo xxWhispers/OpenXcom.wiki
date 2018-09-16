@@ -2,16 +2,23 @@ Welcome to the OpenXcom Lua fork wiki!
 
 [[Xcom Lua API Documentation]]
 
-To get started, first you need to define a rule which tells OpenXcom which script to load. That rule is the "script" rule and looks like the following
+Getting Started 
 
- <nowiki>
-game: 
-  script: scripts/game.lua
+Before we begin, I will assume that you have at least some familiarity with Lua and that you are also familiar with the rules system already in place for OpenXcom. Since this is a new fork of OXCE+, it should also be noted that everything is subject to change and that nothing is set in stone. Okay, with that out of the way, let's get started.
+
+The first thing you are going to want to do is tell the engine where your script is located. To do this, create a new "game.rul" file and put in the following
+
+ <nowiki>game: 
+   script: scripts/game.lua
 </nowiki>
 
-Place that somewhere in your rules and then, on load(or new game) that script will be run. Before the script is run, the engine creates a new Lua context for the script and creates the API as described in the [[Xcom Lua API Documentation]]. Once the context and the API are created, then the script is run. 
+Note: It's not necessary to put it in a file called "game.rul". Technically, anything with a "rul" extension will get loaded, but this is the standard we are using for this tutorial.
 
-The script is only ever run once. It is up to the script to register callback functions via hooks provided by overriding the desired function. For example, if we want our script to execute a custom function every hour of the game in Geoscape, we would use something like the following
+This simply tells the engine that you have a script file located at (mod root)/scripts/game.lua. When a new game is created or when a save game is loaded, this script is then run.
+
+It's worth pointing out that the script is only run once. The Lua context is maintained, so anything you put in the global section of the Lua script will be retained, but unless you override one of the available hooks, the script will never be run again.
+
+Let's go ahead and override one of the hooks. For this example, we want to display a message to the user every day in game time. In the spirit of keeping things simple, we'll just display the age old "hello world" along with displaying how many times it has run
 
  <nowiki>
 TODO
