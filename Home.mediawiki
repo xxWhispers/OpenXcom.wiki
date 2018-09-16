@@ -1,6 +1,6 @@
 Welcome to the OpenXcom Lua fork wiki!
 
-[Xcom Lua API Documentation]
+[[Xcom Lua API Documentation]]
 
 
 xcom.getName()
